@@ -1,0 +1,53 @@
+:Product: Weekly Highlights and Forecasts
+:Issued: 2026 Nov 30 0508 UTC
+# Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
+# Product description and SWPC contact on the Web
+# https://www.swpc.noaa.gov/content/subscription-services
+#
+#                Weekly Highlights and Forecasts
+#
+Highlights of Solar and Geomagnetic Activity
+23 - 29 November 2026
+
+Solar activity was at very low to low levels during the period.
+C-class activity was observed from Region 4584 (S10, L=181,
+class/area Cao/090 on 28 Nov) on 27 and 28 Nov. The largest event
+was a C3.9/2n observed at 27/1849 UTC. The other two numbered active
+regions were mostly simple and quiet. No significant Earth-directed
+eruptions were observed in available coronagraph imagery. 
+
+No proton events were observed at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit reached
+high levels of 3,690 pfu at 29/1635 UTC. Low to moderate levels were
+observed on 23-28 Nov. 
+
+Geomagnetic field activity levels ranged from quiet to G1 (Minor)
+levels. Mostly quiet levels were observed on 23-27 Nov. On 28 Nov,
+unsettled to isolated G1 (Minor) levels were observed. On 29 Nov,
+activity decreased to quiet to isolated active levels. This increase
+in activity was due to the influence of a weak positive polarity CH
+HSS. 
+
+Forecast of Solar and Geomagnetic Activity
+30 November - 26 December 2026
+
+Solar activity is expected to be very low with a chance for C-class
+activity, and a slight chance for R1 (Minor) radio blackouts
+throughout the outlook period. 
+
+No proton events are expected at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit is
+expected to reach high levels on 30 Nov, 01-03 Dec, 06-15 Dec, and
+26 Dec due to the anticipated effects from multiple, recurrent CH
+HSSs. The remainder of the outlook period is likely to be at normal
+to moderate levels. 
+
+Geomagnetic field activity is likely to range from quiet to G1
+(Minor) geomagnetic storm levels. G1 conditions are likely on 04
+Dec; active conditions are likely on 05 Dec, 16 Dec, and 25 Dec;
+unsettled conditions are likely on 30 Nov, 06-07 Dec, 15 Dec, and 26
+Dec. All elevated levels in geomagnetic activity are due to the
+anticipated effects from multiple, recurrent, CH HSSs. The remainder
+of the outlook period is likely to be at mostly quiet levels. 

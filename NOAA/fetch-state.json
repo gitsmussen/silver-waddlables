@@ -1,0 +1,34 @@
+{
+  "https://services.swpc.noaa.gov/products/alerts.json": {
+    "etag": "\"7263-661e7bc146dab\"",
+    "last_modified": "Sat, 05 Dec 2026 19:09:41 GMT"
+  },
+  "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json": {
+    "etag": "\"12b7-661e7b9ff32bf\"",
+    "last_modified": "Sat, 05 Dec 2026 19:09:06 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/3-day-forecast.txt": {
+    "etag": "\"72d-661e7bb4d77f1\"",
+    "last_modified": "Sat, 05 Dec 2026 19:09:28 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/3-day-geomag-forecast.txt": {
+    "etag": "\"36f-661e7b94291c2\"",
+    "last_modified": "Sat, 05 Dec 2026 19:08:53 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/daily-geomagnetic-indices.txt": {
+    "etag": "\"f25-661e7bd5a90ab\"",
+    "last_modified": "Sat, 05 Dec 2026 19:10:02 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/discussion.txt": {
+    "etag": "\"7b2-661e7bb4e3b45\"",
+    "last_modified": "Sat, 05 Dec 2026 19:09:28 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/sgarf.txt": {
+    "etag": "\"7ae-661e7bd5b5017\"",
+    "last_modified": "Sat, 05 Dec 2026 19:10:02 GMT"
+  },
+  "https://services.swpc.noaa.gov/text/weekly.txt": {
+    "etag": "\"93f-661e7bd5c55d4\"",
+    "last_modified": "Sat, 05 Dec 2026 19:10:02 GMT"
+  }
+}

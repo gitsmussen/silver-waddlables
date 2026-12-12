@@ -1,0 +1,42 @@
+{
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=1&lat=69.5&lon=17.5": {
+    "expires": "Sat, 12 Dec 2026 13:41:34 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:14 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=125&lat=69.3&lon=17.53": {
+    "expires": "Sat, 12 Dec 2026 13:41:53 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:21 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=13&lat=69.28&lon=17.05": {
+    "expires": "Sat, 12 Dec 2026 13:41:05 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:20 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=20&lat=69.17&lon=17.73": {
+    "expires": "Sat, 12 Dec 2026 13:42:00 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:17 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=3&lat=69.2&lon=17.0": {
+    "expires": "Sat, 12 Dec 2026 13:41:36 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:19 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=4&lat=69.44&lon=17.3": {
+    "expires": "Sat, 12 Dec 2026 13:40:40 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:13 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=5&lat=69.08&lon=17.17": {
+    "expires": "Sat, 12 Dec 2026 13:40:55 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:18 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=8&lat=69.2&lon=17.06": {
+    "expires": "Sat, 12 Dec 2026 13:40:38 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:12 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=8&lat=69.22&lon=18.0": {
+    "expires": "Sat, 12 Dec 2026 13:40:55 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:16 GMT"
+  },
+  "https://api.met.no/weatherapi/locationforecast/2.0/complete?altitude=8&lat=69.35&lon=18.07": {
+    "expires": "Sat, 12 Dec 2026 13:40:53 GMT",
+    "last_modified": "Sat, 12 Dec 2026 13:10:15 GMT"
+  }
+}

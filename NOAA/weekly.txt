@@ -1,0 +1,48 @@
+:Product: Weekly Highlights and Forecasts
+:Issued: 2026 Dec 21 0103 UTC
+# Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
+# Product description and SWPC contact on the Web
+# https://www.swpc.noaa.gov/content/subscription-services
+#
+#                Weekly Highlights and Forecasts
+#
+Highlights of Solar and Geomagnetic Activity
+14 - 20 December 2026
+
+Solar activity was at very low levels throughout the week with only
+B-levels enhancements observed. A CME from 17 Dec, first observed in
+STEREO coronagraph imagery at 17/0408 UTC, was anticipated to arrive
+late on 20 Dec through early 21 Dec, but this feature was not yet
+observed in solar wind data at the time of writing. No additional
+Earth-directed CMEs were observed. 
+
+No proton events were observed at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit was at
+normal to moderate levels throughout the period. 
+
+Geomagnetic field activity was at quiet to unsettled levels on 14-15
+Dec due to positive polarity CH HSS influences, followed by quiet
+conditions over 16-18 Dec. Quiet to unsettled levels were observed
+again on 19-20 Dec following slightly enhanced solar wind
+conditions. 
+
+Forecast of Solar and Geomagnetic Activity
+21 December - 16 January 2027
+
+Solar activity is expected to be at very low levels with a varying
+chance for C-class flare activity through 16 Jan. 
+
+No proton events are expected at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit is
+expected to reach high levels on 26-30 Dec and 02-09 Jan. Normal to
+moderate levels are likely to prevail throughout the remainder of
+the outlook period. 
+
+Geomagnetic field activity is likely to reach G1 (Minor) storm
+levels on 21 Dec, with active conditions likely on 22 Dec, due to
+the anticipated arrival of a CME from 17 Dec. Active conditions are
+likely again on 26 and 31 Dec, and 10-11 Jan, due to multiple,
+recurrent, CH HSSs. Quiet and quiet to unsettled conditions are
+expected to prevail throughout the remainder of the outlook period. 

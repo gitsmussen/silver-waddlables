@@ -1,0 +1,58 @@
+:Product: Weekly Highlights and Forecasts
+:Issued: 2026 Dec 07 0344 UTC
+# Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
+# Product description and SWPC contact on the Web
+# https://www.swpc.noaa.gov/content/subscription-services
+#
+#                Weekly Highlights and Forecasts
+#
+Highlights of Solar and Geomagnetic Activity
+30 November - 06 December 2026
+
+Solar activity was at very low to R1 (Minor) levels during the
+period. C-class activity was observed from Regions 4583 (N05, L=220,
+class/area Dai/100 on 03 Dec), 4584 (S11, L=181, class/area Dsi/090
+on 30 Nov), 4587 (S04, L=198, class/area Cso/130 on 06 Dec), 4588
+(S12, L=100, class/area Cao/100 on 05 Dec), and 4589 (S16, L=182,
+class/area Dro/060 on 05 Dec). Region 4588 produced the largest
+events of the period; an impulsive M1.1 flare at 02/1508 UTC and an
+impulsive M1.0 flare at 03/0528 UTC. A Type II Sweep, with an
+estimated velocity of 521 km/s, was observed at 06/1726 UTC from an
+area of emerging flux near N15W05. 
+
+No proton events were observed at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous reached high
+levels on 30 Nov, 01-04 Dec, and 06 Dec. The highest flux levels of
+4,650 pfu was observed at 01/1545 UTC. Low to moderate levels were
+observed on 05 Dec. 
+
+Geomagnetic field activity ranged from quiet to unsettled levels.
+Quiet levels were observed on 30 Nov, 01-02 Dec, and 04 Dec. Quiet
+to unsettled levels were observed on 03 Dec and 05-06 Dec. The
+unsettled activity was due to the influence of a weak negative CH
+HSS. 
+
+Forecast of Solar and Geomagnetic Activity
+07 December - 02 January 2027
+
+Solar activity is expected to be very low with a chance for C-class
+activity, and a slight chance for R1 (Minor) radio blackouts
+throughout the outlook period. 
+
+No proton events are expected at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit is
+expected to reach high levels on 07-15 dec, 26-30 Dec, and 02 Jan
+due to the anticipated effects from multiple, recurrent CH HSSs. The
+remainder of the outlook period is likely to be at normal to
+moderate levels. 
+
+Geomagnetic field activity is likely to range from quiet to G1
+(Minor) geomagnetic levels. G1 conditions are likely on 25 Dec;
+active conditions are likely on 09 Dec, 13 Dec, and 26 Dec;
+unsettled conditions are likely on 07-08 Dec, 10 Dec, 14-15 Dec, 27
+Dec, 31 Dec, and 01-02 Jan. All elevated levels in geomagnetic
+activity are due to the anticipated effects from multiple,
+recurrent, CH HSSs. The remainder of the outlook period is likely to
+be at mostly quiet levels. 

@@ -1,0 +1,49 @@
+:Product: Weekly Highlights and Forecasts
+:Issued: 2026 Dec 14 0230 UTC
+# Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
+# Product description and SWPC contact on the Web
+# https://www.swpc.noaa.gov/content/subscription-services
+#
+#                Weekly Highlights and Forecasts
+#
+Highlights of Solar and Geomagnetic Activity
+07 - 13 December 2026
+
+Solar activity was at low levels with only C-class flare activity
+observed throughout the week. Regions 4587 (S03, L=110,
+class/area=Dki/300 on 10 Dec), 4588 (S11,L=98, class/area=Cao/130 on
+09 Dec), and 4590 (N16, L=139, class/area=Dao/181 on 11 Dec) were
+the most active regions on the disk and produced the bulk of the
+C-flare activity. No Earth-directed CMEs were observed. 
+
+No proton events were observed at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit reached
+high levels on 07-11 and 13 Dec, with normal to moderate levels
+observed on 12 Dec. 
+
+Geomagnetic field activity was at quiet to unsettled levels on 07
+Dec under waning -CH HSS influences. Quiet conditions were observed
+on 08 Dec, with quiet to unsettled levels observed on 09 Dec,
+followed by quiet condtions again on 10 Dec. Quiet to unsettled
+levels were observed on 11 Dec, with active levels observed on 12
+Dec, due to -CH HSS influences. 
+
+Forecast of Solar and Geomagnetic Activity
+14 December - 09 January 2027
+
+Solar activity is expected to be at low levels with a varying chance
+(10-50%) for M-class (R1-R2/Minor-Moderate) flare activity
+throughout the outlook period. 
+
+No proton events are expected at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit is
+expected to reach high levels on 14-19 Dec, 26-30 Dec, and 02-09
+Jan. Normal to moderate levels are expected to prevail throughout
+the remainder of the outlook period. 
+
+Geomagnetic field activity is likely to reach G1 (Minor) geomagnetic
+storm levels on 25 Dec, followed by active levels on 26 Dec, due to
++CH HSS influences. Periods of active conditions are likely on 14
+Dec due to +CH HSS influences, and again on 17 Dec due to -CH HSS. 

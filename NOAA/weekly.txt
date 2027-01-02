@@ -1,0 +1,63 @@
+:Product: Weekly Highlights and Forecasts
+:Issued: 2026 Dec 28 0739 UTC
+# Prepared by the US Dept. of Commerce, NOAA, Space Weather Prediction Center
+# Product description and SWPC contact on the Web
+# https://www.swpc.noaa.gov/content/subscription-services
+#
+#                Weekly Highlights and Forecasts
+#
+Highlights of Solar and Geomagnetic Activity
+21 - 27 December 2026
+
+Solar activity was at low levels throughout the week, with eight
+C-class flares observed. Of those eight, only three came from
+numbered active regions. The remainder were limb events, including
+the largest, a C2.3 event on 27 December from the northeast. There
+were ten numbered regions on the visible disk during the period, two
+of which produced flares. Region 4597 (S08, L=189, class/area
+Hax/090 on 25 Dec) was the most productive, producing a C1.5 event
+on 24 December at 1108 and a C1.7 event on 26 December at 1054 UTC.
+Region 4593 (S05, L=171, class/area Cso/050 on 26 Dec). The
+remaining regions were unproductive. No significant Earth-directed
+CMEs were observed. 
+
+No proton events were observed at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit began
+the week at moderate levels, rising to high levels on 24 December
+where it remained, reaching a peak of 7430 pfu on 26 Deember at 1605
+UTC. The elevated conditions were attributed to the influence of a
+high speed solar wind stream described below. 
+
+Geomagnetic field activity began and ended the week at quiet levels,
+puntuated by a period of G1 (Minor) to G2 (Moderate) storm
+conditions on 23-24 December. This increased activity was associated
+with the onset of a positive polarity coronal hole high speed stream
+with a possibly embedded transient from 19 December. G1 conditions
+began during the 15-18 UTC synoptic period on the 23rd, and reached
+G2 levels during the 03-06 and 18-21 UTC periods on the 24th. By the
+25th, conditions had tempered to unsettled levels as the stream
+became established. The 26-27th saw only quiet levels. 
+
+Forecast of Solar and Geomagnetic Activity
+28 December - 23 January 2027
+
+Solar activity is expected to be at very low to low levels
+throughout the forecast period. Occasional C-class flare activity is
+anticipated, early in the period as a NE Limb region rotates into
+view, and during the last week of the period as old regions return. 
+
+No proton events are expected at geosynchronous orbit.
+
+The greater than 2 MeV electron flux at geosynchronous orbit is
+expected to be at moderate to high levels throughout the forecaswt
+period. High levels are expected from 28-30 Dec, 02-09 Jan, and
+20-23 Jan in response to fast solar wind streams. 
+
+Geomagnetic field activity is expected to be at quiet levels during
+the majority of the forecast period. Unsettled to active conditions
+are anticipated on 31 Dec-02 Jan, 07-08 and 10-11 Jan, associated
+with recurrent fast solar wind streams. Additionally, active to
+minor storm conditions, with a slight chance to reach moderate
+levels, are expected from 19-21 Jan as a robust recurrent coronal
+hole high speed wind stream becomes geoeffective. 
